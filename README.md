@@ -552,6 +552,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild.
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
+- **[Ours v1 MCP](https://github.com/oursmemeg-dev/ours-mcp)** - Non-custodial BNB Smart Chain (`chainId: 56`, DefiLlama-indexed) & free 10M USDC testnet (`chainId: 97`) perpetual DEX & 24/7 Gold launchpad MCP server (48/50 tools), paired with [oursmeme-agent-skills](https://github.com/oursmemeg-dev/oursmeme-agent-skills).
 
 ## Clients
 
