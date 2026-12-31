@@ -464,6 +464,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[OpenAI](https://github.com/pierrebrunelle/mcp-server-openai)** - Query OpenAI models directly from Claude using MCP protocol
 - **[OpenAPI Schema Explorer](https://github.com/kadykov/mcp-openapi-schema-explorer)** - Token-efficient access to OpenAPI/Swagger specs via MCP Resources
 - **[OpenMF-mifosx-self-service](https://github.com/openMF/mcp-mifosx-self-service)** - Access Apache Fineract self-service APIs for registration, authentication, account management, and transactions via MCP.
+- **[OursMeme](https://github.com/oursmemeg-dev/ours-mcp)** - Non-custodial 50x Pyth perpetual futures MCP on BNB Smart Chain (DefiLlama-indexed), featuring keyless remote HTTP (`https://api.ours.meme/api/mcp`, 48 tools), local 0-gas EIP-712 sessions (`npx -y ours-mcp`, 56 tools), and ARD 1.0 manifest (`https://ours.meme/.well-known/ard.json`).
 - **[Package Registry Search](https://github.com/artmann/package-registry-mcp)** - Search and get up-to-date information about NPM, Cargo, PyPi, and NuGet packages.
 - **[Pandoc](https://github.com/vivekVells/mcp-pandoc)** - MCP server for seamless document format conversion using Pandoc, supporting Markdown, HTML, and plain text, with other formats like PDF, csv and docx in development.
 - **[Paperless-MCP](https://github.com/baruchiro/paperless-mcp)** - An MCP server for interacting with a Paperless-NGX API server. This server provides tools for managing documents, tags, correspondents, and document types in your Paperless-NGX instance.
